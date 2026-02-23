@@ -1,0 +1,15 @@
+{
+  "frontend/src/App.tsx": "Main application component that handles authentication state and routing between login screen, conversation list, and chat view.",
+  "frontend/src/components/LoginScreen.tsx": "Login screen component with Internet Identity authentication, displaying welcome banner and app branding.",
+  "frontend/src/components/Layout.tsx": "Application layout wrapper with header containing app icon/branding, user menu with principal display, and footer with attribution.",
+  "frontend/src/components/ConversationList.tsx": "Displays list of contacts with ability to select a contact to start chatting and add new contacts via dialog.",
+  "frontend/src/components/AddContactDialog.tsx": "Modal dialog for adding new contacts by entering their name and Internet Identity principal with validation.",
+  "frontend/src/components/ChatView.tsx": "Chat interface displaying conversation messages with contact info header, scrollable message list, and message input area.",
+  "frontend/src/components/MessageInput.tsx": "Message composition component with textarea input and send button, supporting Enter key submission.",
+  "frontend/src/hooks/useContacts.ts": "Zustand store for managing contacts list with persistence, providing add contact and get contact name functionality.",
+  "frontend/src/hooks/useMessages.ts": "React Query hooks for fetching conversation messages with polling and sending messages with metadata formatting.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as queries are implemented in feature-specific hooks.",
+  "frontend/src/index.css": "Global styles with warm earth tone OKLCH color system (terracotta, sage green, cream) for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending theme with custom earth tone colors, Inter/JetBrains Mono fonts, and custom border radius.",
+  "frontend/index.html": "HTML entry point with app icon favicon and meta tags for the USA WhatsApp application."
+}

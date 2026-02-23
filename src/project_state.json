@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "WhatsApp-like messaging application for USA users",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Modern messaging app icon with warm earth tones featuring a speech bubble or chat symbol (app-icon.dim_512x512.png)\n- Welcome banner with abstract communication motifs in terracotta and sage green palette (welcome-banner.dim_1200x400.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-user-authentication-system-using-internet-identity-for-secure-login-and-user-identification",
+      "title": "Create a user authentication system using Internet Identity for secure login and user identification",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-contact-list-system-where-users-can-add-and-manage-contacts-by-their-internet-identity-principal",
+      "title": "Implement a contact list system where users can add and manage contacts by their Internet Identity principal",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-real-time-messaging-interface-where-users-can-send-and-receive-text-messages-with-their-contacts",
+      "title": "Build a real-time messaging interface where users can send and receive text messages with their contacts",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-conversation-list-view-showing-all-active-chats-with-preview-of-the-last-message-and-timestamp",
+      "title": "Design a conversation list view showing all active chats with preview of the last message and timestamp",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-mobile-first-responsive-ui-with-a-clean-messaging-interface-optimized-for-usa-users-featuring-a-distinctive-modern-design-with-warm-earth-tones-terracotta-sage-green-cream-and-clear-typography-that-evokes-accessibility-and-trust",
+      "title": "Create a mobile-first responsive UI with a clean messaging interface optimized for USA users, featuring a distinctive modern design with warm earth tones (terracotta, sage green, cream) and clear typography that evokes accessibility and trust",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-generated-app-icon-and-welcome-banner-images-as-static-assets-in-frontend-public-assets-generated",
+      "title": "Display generated app icon and welcome banner images as static assets in frontend/public/assets/generated",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create USA WhatsApp messaging application",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Implement message persistence in the backend so all conversations and messages are stored and retrievable",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "USA WhatsApp",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

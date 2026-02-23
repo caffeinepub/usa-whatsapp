@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Motoko actor implementing a messaging backend with conversation storage keyed by sorted participant principals, providing sendMessage and getConversation query functions.",
+  "feature_evidence.json": "Feature evidence report documenting implementation of authentication, contact management, messaging, conversation list, responsive UI, and static asset display features with associated files and test IDs.",
+  "frontend-file-summaries.txt": "JSON object containing one-sentence summaries of all frontend source files including components, hooks, styles, and configuration.",
+  "frontend/index.css": "Tailwind CSS configuration defining OKLCH color variables for light and dark modes with warm earth tone palette (terracotta, sage green, cream) and custom radius.",
+  "frontend/index.html": "HTML entry point with app icon favicon, meta tags, and root div for mounting the React application.",
+  "frontend/src/App.tsx": "Root application component managing authentication state, routing between login/conversation list/chat views, and rendering loading states with Toaster for notifications.",
+  "frontend/src/components/AddContactDialog.tsx": "Modal dialog component with form for adding contacts by name and principal, including validation and toast notifications.",
+  "frontend/src/components/ChatView.tsx": "Chat interface component displaying contact header, scrollable message list with sender-based styling, and message input area with auto-scroll to latest message.",
+  "frontend/src/components/ConversationList.tsx": "Contact list component showing all contacts with avatars and principals, empty state with call-to-action, and button to open add contact dialog.",
+  "frontend/src/components/Layout.tsx": "Main layout component with header (app logo, title, user avatar dropdown with principal and sign-out), main content area, and footer with caffeine.ai attribution.",
+  "frontend/src/components/LoginScreen.tsx": "Login screen component displaying app branding, welcome banner image, and Internet Identity sign-in button with loading state.",
+  "frontend/src/components/MessageInput.tsx": "Message input component with textarea and send button that handles message submission to a contact, supports Enter key to send and Shift+Enter for newlines.",
+  "frontend/src/hooks/useActor.ts": "React Query hook that creates and manages the backend actor instance based on Internet Identity authentication state, invalidating dependent queries when identity changes.",
+  "frontend/src/hooks/useContacts.ts": "Zustand store with localStorage persistence for managing contacts (principal/name pairs) and retrieving contact display names.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context provider and hook for Internet Identity authentication, managing login/logout flow, identity state, and AuthClient lifecycle with configurable options.",
+  "frontend/src/hooks/useMessages.ts": "React Query hooks for fetching conversation messages (polling every 3 seconds) and sending messages with metadata format 'SENDER|TIMESTAMP|CONTENT'.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file indicating queries are implemented in feature-specific hooks (useMessages, useContacts).",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom warm earth-tone color palette (terracotta, sage, cream) defined using OKLCH color space for both light and dark modes.",
+  "frontend/src/main.tsx": "Application entry point that sets up React root with QueryClientProvider and InternetIdentityProvider wrapping the main App component.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration defining a custom design system with OKLCH color variables for warm earth tones (terracotta, sage, cream), extended theme settings including typography, container queries, animations, and custom font families (Inter, JetBrains Mono).",
+  "project_state.json": "Project state file tracking a WhatsApp-like messaging application with Internet Identity authentication, contact management, real-time messaging, and mobile-first UI features; includes pending feature requests for message persistence."
+}

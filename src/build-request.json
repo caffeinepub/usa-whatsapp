@@ -1,0 +1,137 @@
+{
+  "kind": "build_request",
+  "title": "Create USA WhatsApp messaging application",
+  "projectName": "USA WhatsApp",
+  "priority": "high",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a user authentication system using Internet Identity for secure login and user identification",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can log in using Internet Identity",
+        "User identity is persisted across sessions",
+        "Authentication state is available throughout the application"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement a contact list system where users can add and manage contacts by their Internet Identity principal",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can add contacts using Internet Identity principals",
+        "Contact list displays all added contacts with names or identifiers",
+        "Users can view their complete contact list"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Build a real-time messaging interface where users can send and receive text messages with their contacts",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can select a contact to open a conversation",
+        "Users can send text messages to contacts",
+        "Messages are displayed in chronological order in a chat interface",
+        "New messages appear automatically using React Query polling (as WebSockets are not supported)"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Design a conversation list view showing all active chats with preview of the last message and timestamp",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Main view displays a list of all conversations",
+        "Each conversation shows contact name, last message preview, and timestamp",
+        "Users can tap a conversation to open the full chat"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement message persistence in the backend so all conversations and messages are stored and retrievable",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All messages are stored with sender, recipient, content, and timestamp",
+        "Users can retrieve their message history with any contact",
+        "Messages persist across user sessions"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Create a mobile-first responsive UI with a clean messaging interface optimized for USA users, featuring a distinctive modern design with warm earth tones (terracotta, sage green, cream) and clear typography that evokes accessibility and trust",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Interface is fully responsive and works on mobile devices",
+        "Design uses warm, welcoming color palette distinct from typical blue messaging apps",
+        "Layout follows messaging app conventions (conversation list, chat view, input field)",
+        "Typography is clear and highly readable"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Display generated app icon and welcome banner images as static assets in frontend/public/assets/generated",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "App icon is displayed in appropriate locations",
+        "Welcome banner appears on login or home screen",
+        "Images are served from static asset directory"
+      ]
+    }
+  ],
+  "constraints": [
+    "Must use Internet Identity for authentication (no third-party auth services)",
+    "Cannot implement WebSockets or real-time push notifications; use React Query polling instead",
+    "No integration with actual WhatsApp services or APIs",
+    "All messaging functionality must be contained within the Internet Computer application"
+  ],
+  "nonGoals": [
+    "Integration with real WhatsApp platform or phone numbers",
+    "SMS or phone-based authentication",
+    "Voice or video calling features",
+    "Group chats (focus on one-to-one messaging)",
+    "Media sharing beyond text messages in initial version",
+    "End-to-end encryption beyond what Internet Computer provides",
+    "Push notifications to mobile devices"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Modern messaging app icon with warm earth tones featuring a speech bubble or chat symbol (app-icon.dim_512x512.png)",
+      "Welcome banner with abstract communication motifs in terracotta and sage green palette (welcome-banner.dim_1200x400.png)"
+    ],
+    "edits": []
+  }
+}

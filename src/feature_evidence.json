@@ -1,0 +1,121 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-user-authentication-system-using-internet-identity-for-secure-login-and-user-identification",
+      "featureTitle": "Create a user authentication system using Internet Identity for secure login and user identification",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/LoginScreen.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-contact-list-system-where-users-can-add-and-manage-contacts-by-their-internet-identity-principal",
+      "featureTitle": "Implement a contact list system where users can add and manage contacts by their Internet Identity principal",
+      "files": [
+        "frontend/src/components/AddContactDialog.tsx",
+        "frontend/src/hooks/useContacts.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-build-a-real-time-messaging-interface-where-users-can-send-and-receive-text-messages-with-their-contacts",
+      "featureTitle": "Build a real-time messaging interface where users can send and receive text messages with their contacts",
+      "files": [
+        "frontend/src/components/ChatView.tsx",
+        "frontend/src/components/MessageInput.tsx",
+        "frontend/src/hooks/useMessages.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-conversation-list-view-showing-all-active-chats-with-preview-of-the-last-message-and-timestamp",
+      "featureTitle": "Design a conversation list view showing all active chats with preview of the last message and timestamp",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ConversationList.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-mobile-first-responsive-ui-with-a-clean-messaging-interface-optimized-for-usa-users-featuring-a-distinctive-modern-design-with-warm-earth-tones-terracotta-sage-green-cream-and-clear-typography-that-evokes-accessibility-and-trust",
+      "featureTitle": "Create a mobile-first responsive UI with a clean messaging interface optimized for USA users, featuring a distinctive modern design with warm earth tones (terracotta, sage green, cream) and clear typography that evokes accessibility and trust",
+      "files": [
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-display-generated-app-icon-and-welcome-banner-images-as-static-assets-in-frontend-public-assets-generated",
+      "featureTitle": "Display generated app icon and welcome banner images as static assets in frontend/public/assets/generated",
+      "files": [
+        "frontend/src/components/Layout.tsx",
+        "frontend/src/components/LoginScreen.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

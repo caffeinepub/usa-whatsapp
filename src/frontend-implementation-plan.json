@@ -1,0 +1,165 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "USA WhatsApp Messaging Application - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Implement Internet Identity authentication system for secure user login",
+      "acceptanceCriteria": [
+        "Users can log in using Internet Identity",
+        "User identity is persisted across sessions",
+        "Authentication state is available throughout the application"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Integrate Internet Identity authentication provider to wrap the application and provide authentication state throughout the component tree"
+        },
+        {
+          "path": "frontend/src/hooks/useAuth.ts",
+          "operation": "create",
+          "description": "Create authentication hook that manages Internet Identity login/logout state and exposes authenticated principal to components"
+        },
+        {
+          "path": "frontend/src/components/LoginScreen.tsx",
+          "operation": "create",
+          "description": "Create login screen component with Internet Identity login button that triggers authentication flow and displays app branding"
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Build contact management system for adding and viewing contacts by Internet Identity principal",
+      "acceptanceCriteria": [
+        "Users can add contacts using Internet Identity principals",
+        "Contact list displays all added contacts with names or identifiers",
+        "Users can view their complete contact list"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ContactList.tsx",
+          "operation": "create",
+          "description": "Create contact list component that displays all contacts with their principal identifiers and allows selection for messaging"
+        },
+        {
+          "path": "frontend/src/components/AddContactDialog.tsx",
+          "operation": "create",
+          "description": "Create dialog component for adding new contacts by entering their Internet Identity principal, with validation and submission to backend"
+        },
+        {
+          "path": "frontend/src/hooks/useContacts.ts",
+          "operation": "create",
+          "description": "Create hook that manages contact data using React Query, handles adding contacts, and provides contact list state to components"
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create real-time messaging interface for sending and receiving text messages with contacts",
+      "acceptanceCriteria": [
+        "Users can select a contact to open a conversation",
+        "Users can send text messages to contacts",
+        "Messages are displayed in chronological order in a chat interface",
+        "New messages appear automatically using React Query polling (as WebSockets are not supported)"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ChatView.tsx",
+          "operation": "create",
+          "description": "Create chat view component that displays conversation messages in chronological order with scrolling and message bubbles styled for sender/receiver distinction"
+        },
+        {
+          "path": "frontend/src/components/MessageInput.tsx",
+          "operation": "create",
+          "description": "Create message input component with text field and send button that calls backend sendMessage capability when user submits a message"
+        },
+        {
+          "path": "frontend/src/hooks/useMessages.ts",
+          "operation": "create",
+          "description": "Create hook that fetches conversation messages using React Query with polling enabled for real-time updates, and provides message sending functionality"
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Design conversation list view showing active chats with last message preview and timestamp",
+      "acceptanceCriteria": [
+        "Main view displays a list of all conversations",
+        "Each conversation shows contact name, last message preview, and timestamp",
+        "Users can tap a conversation to open the full chat"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ConversationList.tsx",
+          "operation": "create",
+          "description": "Create conversation list component that displays all active chats with contact identifier, last message preview, and timestamp, with click handlers to navigate to full chat view"
+        },
+        {
+          "path": "frontend/src/hooks/useConversations.ts",
+          "operation": "create",
+          "description": "Create hook that aggregates conversation data from contacts and messages, providing sorted list with last message and timestamp for each conversation"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add routing logic to navigate between conversation list view and individual chat view, and wire ConversationList component into main application layout"
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Implement mobile-first responsive UI with warm earth tone design optimized for USA users",
+      "acceptanceCriteria": [
+        "Interface is fully responsive and works on mobile devices",
+        "Design uses warm, welcoming color palette distinct from typical blue messaging apps",
+        "Layout follows messaging app conventions (conversation list, chat view, input field)",
+        "Typography is clear and highly readable"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define global CSS custom properties for warm earth tone color palette (terracotta, sage green, cream) and configure base typography for clear readability throughout the application"
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind theme with custom color tokens for terracotta, sage green, and cream palette, and configure mobile-first responsive breakpoints"
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create layout component that provides consistent mobile-first structure with header, main content area, and responsive navigation that adapts to screen size"
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Display generated app icon and welcome banner images as static assets in the application",
+      "acceptanceCriteria": [
+        "App icon is displayed in appropriate locations",
+        "Welcome banner appears on login or home screen",
+        "Images are served from static asset directory"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/LoginScreen.tsx",
+          "operation": "modify",
+          "description": "Add welcome banner image from frontend/public/assets/generated/welcome-banner.dim_1200x400.png to login screen display using img element with proper sizing and alt text"
+        },
+        {
+          "path": "frontend/public/index.html",
+          "operation": "modify",
+          "description": "Add favicon link referencing frontend/public/assets/generated/app-icon.dim_512x512.png to display app icon in browser tab and bookmarks"
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Add app icon from frontend/public/assets/generated/app-icon.dim_512x512.png to header section for consistent branding throughout the application"
+        }
+      ]
+    }
+  ]
+}

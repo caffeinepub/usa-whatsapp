@@ -1,0 +1,57 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-23T03:42:07.803Z",
+  "summary": "The implementation successfully addresses most of the BuildRequest requirements, including Internet Identity authentication, contact management, messaging functionality, and a responsive UI with the requested warm earth tone design palette. However, there are critical gaps in backend message persistence logic and the conversation list preview feature is not implemented as specified.",
+  "missing_requirements": [
+    {
+      "id": "REQ-4",
+      "requirement": "Design a conversation list view showing all active chats with preview of the last message and timestamp",
+      "reason": "The ConversationList component displays contacts but does not show the last message preview or timestamp for each conversation. It only shows contact names and principals.",
+      "evidence": [
+        "frontend/src/components/ConversationList.tsx"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "requirement": "Implement message persistence in the backend so all conversations and messages are stored and retrievable with sender, recipient, content, and timestamp",
+      "reason": "The backend stores messages as a simple List<Text> without structured fields for sender, recipient, content, and timestamp. The backend does not properly validate caller identity or store metadata. Messages are formatted as strings in the frontend, but the backend does not enforce or store this structure.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Message metadata formatting implemented in frontend hooks with sender principal and timestamp embedded in message strings",
+      "reason": "While REQ-5 requires backend storage of sender, recipient, content, and timestamp, the implementation only formats this metadata as delimited strings in the frontend (useMessages.ts) rather than implementing proper structured storage in the backend. This is a workaround that does not fulfill the backend requirement.",
+      "evidence": [
+        "frontend/src/hooks/useMessages.ts"
+      ]
+    }
+  ],
+  "confidence": 0.85,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/AddContactDialog.tsx",
+    "frontend/src/components/ChatView.tsx",
+    "frontend/src/components/ConversationList.tsx",
+    "frontend/src/components/Layout.tsx",
+    "frontend/src/components/LoginScreen.tsx",
+    "frontend/src/components/MessageInput.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useContacts.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/hooks/useMessages.ts",
+    "frontend/src/hooks/useQueries.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}
